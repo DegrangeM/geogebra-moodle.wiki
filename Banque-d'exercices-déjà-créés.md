@@ -1,1 +1,3 @@
-A rédiger
+- https://tice.univ-irem.fr/?page_id=2034
+  - De nombreux exos collèges et lycées
+  - Configurer la variable sur `score` et le score max sur `10`
