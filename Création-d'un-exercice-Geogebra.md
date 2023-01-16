@@ -25,4 +25,4 @@ Idée de plan
 
   - Créez un texte indiquant "Déplacer le point M afin que ses coordonnées soient égales à (2;3)"
 
-  - Créer une variable `grade` égale à `Si(M==(2,3), 100, 0)`. Cette commande va vérifier si M est égal à (2,3) est associer à la variable `grade` la valeur `100` si c'est le cas, et la valeur `0` si ce n'est pas le cas. Rappelons que par défaut le score qui sera remonté à Moodle est sur 100. Il serait possible de donner des points partiels avec la formule `Si(M==(2,3), 100, Si(x(M)==2 || y(M) == 3, 25, 0))` par exemple.
+  - Créer une variable `grade` égale à `Si(M==(2,3), 100, 0)`. Cette commande va vérifier si M est égal à (2,3) et associer à la variable `grade` la valeur `100` si c'est le cas, et la valeur `0` si ce n'est pas le cas. Rappelons que par défaut le score qui sera remonté à Moodle est sur 100. Il serait possible de donner des points partiels avec la formule `Si(M==(2,3), 100, Si(x(M)==2 || y(M) == 3, 25, 0))` par exemple.
