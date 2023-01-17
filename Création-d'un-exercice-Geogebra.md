@@ -58,3 +58,5 @@ Idée de plan
   - Vous pouvez maintenant modifier la largeur et la hauteur de votre exercice, ainsi que d'autres options utiles.
 
   - Pensez à appuyer sur Ok puis sur Sauvegarder et Fermer.
+
+- Si vous souhaitez modifier votre exercice, il vous suffit de modifier le fichier Geogebra directement depuis le cloud Geogebra et de le sauvegarder. Vous n'avez pas besoin de regénérer un fichier GIFT.
