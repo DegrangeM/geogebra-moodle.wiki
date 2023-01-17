@@ -40,3 +40,7 @@ Idée de plan
      - Créer un bouton avec pour légende `Valider` et pour script `grade = Si(M==(2,3), 100, 0)`
 
      Avec cette méthode le score ne sera calculé qu'après appuis sur le bouton au lieu d'être calculé en temps réel (à noter que les boutons ne fonctionnent pas lorsque le menu Propriété est ouvert).
+
+- Sauvegarder votre fichier sur le cloud Geogebra (Fichier > Sauvegarder).
+
+- Vous pouvez maintenant copier l'url de la page actuelle qui devrait désormais être de la forme `https://www.geogebra.org/classic/XXXXX`. Vous pouvez ensuite passer à la [génération du fichier Gift](https://github.com/DegrangeM/geogebra-moodle#g%C3%A9n%C3%A9ration-du-fichier-gift) et utiliser cette url que vous venez de copier.
