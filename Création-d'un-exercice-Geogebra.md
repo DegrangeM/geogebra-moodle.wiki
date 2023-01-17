@@ -39,4 +39,4 @@ Idée de plan
 
      - Créer un bouton avec pour légende `Valider` et pour script `grade = Si(M==(2,3), 100, 0)`
 
-     Avec cette méthode le score ne sera calculé qu'après appuis sur le bouton au lieu d'être calculé en temps réel (à noter que les boutons ne fonctionne plus lorsque le menu Propriété est ouvert).
+     Avec cette méthode le score ne sera calculé qu'après appuis sur le bouton au lieu d'être calculé en temps réel (à noter que les boutons ne fonctionnent pas lorsque le menu Propriété est ouvert).
