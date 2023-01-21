@@ -60,3 +60,5 @@ Idée de plan
   - Pensez à appuyer sur Ok puis sur Sauvegarder et Fermer.
 
 - Si vous souhaitez modifier votre exercice, il vous suffit de modifier le fichier Geogebra directement depuis le cloud Geogebra et de le sauvegarder. Vous n'avez pas besoin de regénérer un fichier GIFT.
+
+- Vous pouvez également nommer autrement la variable `grade` et utiliser une autre valeur maximale, il suffira de modifier la configuration par défaut sur la page de génération du Gift (voir étape suivante).
