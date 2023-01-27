@@ -43,7 +43,7 @@ Idée de plan
 
 - Vous pouvez maintenant copier l'url de la page actuelle qui devrait désormais être de la forme `https://www.geogebra.org/classic/XXXXX`. Vous pouvez ensuite passer à la [génération du fichier Gift](https://github.com/DegrangeM/geogebra-moodle#g%C3%A9n%C3%A9ration-du-fichier-gift) et utiliser cette url que vous venez de copier.
 
-# Remarques
+## Remarques
 
 - Si vous souhaitez configurer certaines options supplémentaires :
 
@@ -62,3 +62,7 @@ Idée de plan
 - Si vous souhaitez modifier votre exercice, il vous suffit de modifier le fichier Geogebra directement depuis le cloud Geogebra et de le sauvegarder. Vous n'avez pas besoin de regénérer un fichier GIFT.
 
 - Vous pouvez également nommer autrement la variable `grade` et utiliser une autre valeur maximale, il suffira de modifier la configuration par défaut sur la page de génération du Gift (voir étape suivante).
+
+## Voir aussi
+
+- [[Ajout d'une correction]]
