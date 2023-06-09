@@ -1,3 +1,3 @@
-- https://tice.univ-irem.fr/?page_id=2034
+- https://tice-c2i.apps.math.cnrs.fr/geogebra/geogebra-livrets/
   - De nombreux exos collèges et lycées
   - Configurer la variable sur `score`, le score max sur `10` et la gestion de l'aléatoire sur `Aléatoiriser à chaque actualisation`
